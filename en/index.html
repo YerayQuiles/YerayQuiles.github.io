@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yeray Quiles · Biomedical Engineer and Data Scientist</title>
+  <meta name="description" content="Portfolio of Yeray Quiles, Biomedical Engineer with an MSc in AI and Data Scientist: generative AI (LLM, RAG), machine learning, computer vision and data engineering, mainly in healthcare.">
+  <meta property="og:title" content="Yeray Quiles · Biomedical Engineer and Data Scientist">
+  <meta property="og:description" content="Generative AI, machine learning and data engineering, mainly in healthcare.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yerayquiles.github.io/en/">
+  <meta property="og:image" content="https://yerayquiles.github.io/assets/og-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://yerayquiles.github.io/en/">
+  <link rel="alternate" hreflang="es" href="https://yerayquiles.github.io/">
+  <link rel="alternate" hreflang="en" href="https://yerayquiles.github.io/en/">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Yeray Quiles",
+    "url": "https://yerayquiles.github.io/en/",
+    "image": "https://yerayquiles.github.io/assets/foto.jpg",
+    "jobTitle": "Biomedical Engineer and Data Scientist",
+    "description": "Biomedical Engineer with a Master's in Artificial Intelligence. Generative AI (LLM, RAG), machine learning, computer vision and data engineering, mainly in healthcare.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Rojales",
+      "addressRegion": "Alicante",
+      "addressCountry": "ES"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "GantaBI OneClick"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidad Internacional de Valencia (VIU)"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidad de Alicante"
+      }
+    ],
+    "knowsAbout": [
+      "Artificial intelligence",
+      "LLM",
+      "RAG",
+      "Machine learning",
+      "Computer vision",
+      "Data engineering",
+      "Medical imaging",
+      "Python",
+      "PyTorch",
+      "PostgreSQL",
+      "Apache NiFi",
+      "dbt",
+      "Apache Superset"
+    ],
+    "knowsLanguage": [
+      "es",
+      "ca",
+      "en"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/yerayquiles/"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#"><svg aria-hidden="true" width="36" height="32" viewBox="0 0 36 32"><path d="M2 17h7l4-12 7 23 5-16 3 5h6" fill="none" stroke="#008577" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></svg>Yeray Quiles</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#own">Own &amp; academic</a></li>
+      <li><a href="#background">Background</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="lang" href="../index.html" hreflang="es">ES</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="portrait"><img src="../assets/foto.jpg" alt="Photo of Yeray Quiles"></div>
+    <div>
+      <h1>Yeray Quiles</h1>
+      <div class="role">Biomedical Engineer · MSc in AI · Data Scientist</div>
+      <p>I build AI models and tools for hospitals and digital health companies (RAG systems, predictive models, computer vision), as well as data pipelines and dashboards. My focus is healthcare, but I also work with industry and transport clients, and I’m open to other sectors.</p>
+      <div class="meta"><span>Rojales (Alicante, Spain)</span>&nbsp;· <span>Remote, hybrid or on-site</span>&nbsp;· <span>Open to travel and relocation</span></div>
+      <div class="buttons">
+        <a class="btn primary" href="#projects">See projects</a>
+        <a class="btn" href="../assets/cv/CV_Yeray_Quiles_EN.pdf" download>Download CV</a>
+        <a class="btn" href="https://www.linkedin.com/in/yerayquiles/" target="_blank" rel="noopener">LinkedIn</a>
+        <button type="button" class="btn copy" data-copy="yerayquiles16@gmail.com" data-done="Copied!">Copy email</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Professional projects</h2>
+    <p class="lead">A selection of my work as a Data Scientist, without client names or code for confidentiality.</p>
+
+    <div class="grid">
+
+      <article class="card">
+        <span class="sector">Digital health</span>
+        <h3>RAG APIs over medical documents and drug labels</h3>
+        <p>I built RAG APIs with FastAPI for healthcare clients: one searches a digital health client's medical documents and answers from the retrieved passages; another lets users query drug summaries of product characteristics through a chatbot, including over WhatsApp.</p>
+        <p class="result"><strong>Outcome:</strong> The medical documents API runs in production, covered by tests and validated with load testing.</p>
+        <details>
+          <summary>Technical details</summary>
+          <ul>
+          <li>Retrieval with Qdrant and generation with Llama via Together AI</li>
+          <li>API key roles (admin and user), webhooks and nightly document sync</li>
+          <li>Unit and integration tests, plus load testing to set the optimal concurrency</li>
+          <li>Drug labels: embeddings with Chroma and FAISS, and generation with Llama 3 via Together AI</li>
+          <li>Chatbot available on WhatsApp through Twilio</li>
+          <li>Mapping of ICD and SNOMED codes to the conditions recorded in the medical record</li>
+        </ul>
+        </details>
+        <div class="tags"><span>Python</span><span>RAG</span><span>FastAPI</span><span>Qdrant</span><span>Chroma</span><span>FAISS</span><span>Llama</span><span>Together AI</span><span>Twilio</span><span>ICD / SNOMED</span></div>
+      </article>
+
+      <article class="card">
+        <span class="sector">Healthcare</span>
+        <h3>Multi-agent medical data extraction</h3>
+        <p>I built an agent system that extracts clinical data from the photos patients take of their medical devices (glucose meter, blood pressure monitor, pulse oximeter, scale) and from PDF reports, such as glucose monitoring reports and lab results.</p>
+        <p class="result"><strong>Outcome:</strong> Over 99% accuracy across report formats and, when in doubt, the system doesn't return a wrong value: it flags the case for manual review.</p>
+        <details>
+          <summary>Technical details</summary>
+          <ul>
+          <li>Reading device screens by combining computer vision (YOLO) and PaddleOCR with the LLM itself, depending on the part of the image</li>
+          <li>Search and data extraction from PDF glucose monitoring reports and lab results in different formats</li>
+          <li>Custom agents written in plain Python, without frameworks, that structure the information and store it in PostgreSQL, served through a FastAPI API</li>
+          <li>Comparison of Together AI models, mainly Llama and Mistral, and of different agent architectures to keep the one with the best results</li>
+          <li>Quality control: uncertain cases go to manual review, plus AI-assisted review and tests</li>
+        </ul>
+        </details>
+        <div class="tags"><span>Python</span><span>Llama 3</span><span>Mistral</span><span>Together AI</span><span>YOLO</span><span>PaddleOCR</span><span>FastAPI</span><span>PostgreSQL</span></div>
+      </article>
+
+      <article class="card">
+        <span class="sector">Healthcare</span>
+        <h3>Predicting hip fracture outcomes</h3>
+        <p>I built an end-to-end model that predicts, from the medical record, mortality, mobility, readmission, length of stay and costs for hip fracture patients.</p>
+        <p class="result"><strong>Outcome:</strong> A Streamlit app integrated into the hospital's system, where healthcare professionals check the predictions.</p>
+        <details>
+          <summary>Technical details</summary>
+          <ul>
+          <li>Structured variables and free text from the medical record, merged with clinical assessments</li>
+          <li>Free-text processing mainly with classical NLP</li>
+          <li>Preprocessing and merging of sources, in variants with and without the COVID period</li>
+          <li>Exploratory analysis, regression and a predictive risk model</li>
+          <li>Mapping of ICD and SNOMED codes to the conditions in the medical record</li>
+        </ul>
+        </details>
+        <div class="tags"><span>Python</span><span>pandas</span><span>Jupyter</span><span>NLP</span><span>Streamlit</span><span>ICD / SNOMED</span></div>
+      </article>
+
+      <article class="card">
+        <span class="sector">Public health</span>
+        <h3>Obesity, diabetes and health spending in Mexico</h3>
+        <p>I studied obesity, diabetes, multimorbidity and health spending in Mexico using four public national surveys (ENASEM, ENSANUT, ENIGH and ENNViH), with waves from 2001 to 2022.</p>
+        <p class="result"><strong>Outcome:</strong> Population profiles and statistical analysis of how obesity, diabetes, multimorbidity and health spending relate.</p>
+        <details>
+          <summary>Technical details</summary>
+          <ul>
+          <li>Harmonisation of survey waves with a different schema each year, read from SPSS and Stata</li>
+          <li>Longitudinal and cross-sectional analysis with survey weights</li>
+          <li>BMI transition matrices, a comorbidity index and income and spending deciles</li>
+          <li>Descriptive tables, association tests and multivariate analysis</li>
+          <li>Profile segmentation with clustering (UMAP + k-modes)</li>
+          <li>Layered loading into PostgreSQL with anonymised data, and coordination with a client in another time zone</li>
+        </ul>
+        </details>
+        <div class="tags"><span>Python</span><span>pandas</span><span>pyreadstat</span><span>pingouin</span><span>UMAP</span><span>k-modes</span><span>PostgreSQL</span></div>
+      </article>
+
+      <article class="card">
+        <span class="sector">Healthcare · NLP</span>
+        <h3>Social listening on Duchenne muscular dystrophy</h3>
+        <p>For a foundation, I analysed what is published about this rare disease on Instagram and TikTok, in both text and video, using AI to filter and transcribe the content.</p>
+        <p class="result"><strong>Outcome:</strong> A production database with the relevant posts, their sentiment, themes and verbatim quotes.</p>
+        <details>
+          <summary>Technical details</summary>
+          <ul>
+          <li>Collection of Instagram and TikTok posts and videos with Apify and yt-dlp</li>
+          <li>Cleaning, merging of sources and language filtering</li>
+          <li>Relevance filtering with an LLM (Together AI) and video transcription with Whisper</li>
+          <li>Sentiment analysis (VADER, TextBlob) and keyword analysis</li>
+          <li>Phenomenological analysis with verbatims: literal quotes that illustrate each theme</li>
+          <li>Loading of the results into PostgreSQL in production</li>
+        </ul>
+        </details>
+        <div class="tags"><span>Python</span><span>Apify</span><span>LLM</span><span>Together AI</span><span>Whisper</span><span>VADER</span><span>TextBlob</span><span>PostgreSQL</span></div>
+      </article>
+
+      <article class="card">
+        <span class="sector">Digital media</span>
+        <h3>Hybrid semantic search</h3>
+        <p>I built a search engine prototype for a foundation's online magazine that combines keyword and semantic search, and prepared the migration of its articles.</p>
+        <p class="result"><strong>Outcome:</strong> Search quality measured with relevance judgments and nDCG@10, and articles migrated without duplicates.</p>
+        <details>
+          <summary>Technical details</summary>
+          <ul>
+          <li>PostgreSQL full-text search combined with vector search (pgvector)</li>
+          <li>FastAPI service deployed with Docker</li>
+          <li>Comparison of polling versus PostgreSQL LISTEN/NOTIFY so new articles show up within minutes</li>
+          <li>Cleaning of WordPress HTML and migration of the articles from the WXR export, matched against an Excel index</li>
+          <li>WordPress and Elementor tweaks (PHP and CSS) and automated visual checks with Playwright</li>
+          <li>Effort estimation and task split with the front-end and back-end teams</li>
+        </ul>
+        </details>
+        <div class="tags"><span>Python</span><span>PostgreSQL</span><span>pgvector</span><span>FastAPI</span><span>Docker</span><span>WordPress</span><span>Playwright</span></div>
+      </article>
+
+      <article class="card">
+        <span class="sector">Automotive</span>
+        <h3>Real-time computer vision to validate instrument clusters</h3>
+        <p>I built a system that validates vehicle instrument clusters on the test bench: it detects the state of the dashboard icons from video in real time and reads the speed.</p>
+        <p class="result"><strong>Outcome:</strong> In use by factory technicians to validate instrument clusters on the test bench.</p>
+        <details>
+          <summary>Technical details</summary>
+          <ul>
+          <li>Multi-label classification of icon states, across several regions of interest at once</li>
+          <li>Transfer learning in Keras, comparing several pretrained CNNs (ResNet, MobileNet and EfficientNet, among others)</li>
+          <li>Manual labelling of the training images</li>
+          <li>Speed reading with PaddleOCR: region-of-interest selector, text detection and OCR</li>
+          <li>Real-time video processing with OpenCV, with FastAPI and Redis to serve results instantly</li>
+        </ul>
+        </details>
+        <div class="tags"><span>Python</span><span>Keras</span><span>OpenCV</span><span>CNN</span><span>Transfer learning</span><span>PaddleOCR</span><span>FastAPI</span><span>Redis</span></div>
+      </article>
+
+      <article class="card">
+        <span class="sector">Industry</span>
+        <h3>Predictive maintenance for motors</h3>
+        <p>For an industrial client, I applied unsupervised anomaly detection to motor data: with no labelled data, the system identifies outliers and anomalous behaviour that may signal a failure.</p>
+        <p class="result"><strong>Outcome:</strong> Alerts on the plant floor for possible failures, with a production pipeline and results in Superset dashboards.</p>
+        <details>
+          <summary>Technical details</summary>
+          <ul>
+          <li>Baseline analysis, preprocessing and feature engineering of the motor data</li>
+          <li>Unsupervised anomaly detection with Isolation Forest, through iterative modelling</li>
+          <li>Production pipeline with incremental orchestration</li>
+          <li>Batch migration of historical data from SQL Server to PostgreSQL (AWS RDS) to predict rejects, with logging and month-by-month validation against the source</li>
+          <li>Superset dashboards, migrated from Klipfolio with Apache NiFi</li>
+        </ul>
+        </details>
+        <div class="tags"><span>Python</span><span>pandas</span><span>Isolation Forest</span><span>SQL Server</span><span>PostgreSQL</span><span>AWS RDS</span><span>Apache NiFi</span><span>Superset</span></div>
+      </article>
+
+      <article class="card">
+        <span class="sector">Transport · Healthcare · Social</span>
+        <h3>Data platforms and dashboards</h3>
+        <p>I migrated the dashboards of transport groups, a social organisation and an ICU clinical software from legacy tools (Klipfolio, Pentaho Kettle, Java integrations) to an in-house platform built on Apache NiFi, PostgreSQL, dbt and Superset.</p>
+        <p class="result"><strong>Outcome:</strong> The same numbers as the legacy system, verified with automated parity tests, and a switchover with no service interruption.</p>
+        <details>
+          <summary>Technical details</summary>
+          <ul>
+          <li>Ingestion with Apache NiFi from ERP, accounting, SQL Server, the WebFleet API, web forms and Excel files on Google Drive</li>
+          <li>Layered model in PostgreSQL (raw, stg, int, mart) and dbt transformations orchestrated from NiFi</li>
+          <li>Parity tests with a frozen baseline, column-by-column comparison and a regression gate that fails if the numbers change</li>
+          <li>Consolidated P&amp;L for two companies, excluding intercompany billing, reconciled to the cent with a daily check</li>
+          <li>ICU bed and operating theatre dashboards for the clinical software</li>
+          <li>Reliability: email alerts, checks that block publishing partial data, and an external NiFi monitor on AWS EC2</li>
+          <li>DEV → PROD promotion with Git and per-environment parameters, and personal data minimisation (GDPR)</li>
+        </ul>
+        </details>
+        <div class="tags"><span>Apache NiFi</span><span>PostgreSQL</span><span>dbt</span><span>Superset</span><span>SQL Server</span><span>AWS</span><span>Git</span><span>Python</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="own">
+  <div class="wrap">
+    <h2>Personal projects and research</h2>
+
+    <div class="grid">
+
+      <article class="card">
+        <a class="shot" href="https://biomeylabs.com" target="_blank" rel="noopener"><img src="../assets/img/biomeylabs.jpg" alt="Biomey Labs website homepage" width="1200" height="679" loading="lazy"></a>
+        <span class="sector">Founder</span>
+        <h3>Biomey Labs</h3>
+        <p>AI platform for psychology practices: it turns the recorded session into a structured clinical record, offers a chatbot to query each patient's information, and integrates practice management: calendar, reminders, consent forms and payments. I design and build it end to end.</p>
+        <p class="result"><strong>Status:</strong> Live for testing, with fictitious data until GDPR compliance is complete.</p>
+        <details>
+          <summary>Technical details</summary>
+          <ul>
+          <li>Next.js web app with Supabase (PostgreSQL, Auth and Storage) hosted in the EU, with tenant isolation through RLS verified by database tests (pgTAP)</li>
+          <li>Python worker with a job queue in PostgreSQL: transcription with faster-whisper (large-v3) on GPU, structured summaries with an LLM and embedding generation</li>
+          <li>Draft clinical note with references to the minute of the recording, which the professional reviews, edits and signs</li>
+          <li>Chat over the patient's record (RAG) that cites the sessions behind each answer; it started on pgvector and moved to storing embeddings encrypted with each patient's key, with similarity search in memory</li>
+          <li>Health data (GDPR, art. 9): encrypted transcripts, automatic audio deletion, EU providers and a data protection impact assessment</li>
+          <li>Practice management: calendar, email reminders, remotely signed consent forms, payments, expenses and a tax summary</li>
+          <li>Deployed with Docker and Coolify on OVHcloud servers; local LLM with Ollama or via an API within the EU</li>
+        </ul>
+        </details>
+        <a class="more" href="https://biomeylabs.com" target="_blank" rel="noopener">biomeylabs.com →</a>
+        <div class="tags"><span>Next.js</span><span>Supabase</span><span>Python</span><span>Whisper</span><span>LLM</span><span>RAG</span><span>pgvector</span><span>GDPR</span></div>
+      </article>
+
+      <article class="card">
+        <a class="shot" href="https://derbyradio.com" target="_blank" rel="noopener"><img src="../assets/img/derbyradio.jpg" alt="Derby Radio website homepage" width="1200" height="679" loading="lazy"></a>
+        <span class="sector">Cofounder &amp; CTO</span>
+        <h3>Derby Radio</h3>
+        <p>Platform that connects football fans looking for a seat to the stadium with whoever organises the trip, and helps supporters' clubs manage their members.</p>
+        <p class="result"><strong>Status:</strong> Live: fans and supporters' clubs use it to organise their trips to matches.</p>
+        <details>
+          <summary>Technical details</summary>
+          <ul>
+          <li>FastAPI backend (SQLAlchemy, Pydantic) and Next.js frontend with Tailwind and shadcn/ui</li>
+          <li>Database and authentication on Supabase (PostgreSQL) with RLS policies, deployed with Docker on Railway</li>
+          <li>Seat booking on trips run by supporters' clubs, agencies or car-sharing drivers, and membership campaigns with sign-ups, priced tiers and payment tracking</li>
+          <li>Digital membership card with a QR code that the club validates at the door from a phone, and maps with Leaflet</li>
+          <li>Geocoding with several providers in cascade and a monthly cost cap</li>
+          <li>Transactional emails with Resend and integration tests with pytest</li>
+          <li>Product design, user acquisition campaigns, and legal and payments analysis (Bizum, PSD2)</li>
+        </ul>
+        </details>
+        <a class="more" href="https://derbyradio.com" target="_blank" rel="noopener">derbyradio.com →</a>
+        <div class="tags"><span>FastAPI</span><span>Next.js</span><span>Supabase</span><span>PostgreSQL</span><span>Docker</span><span>Product</span></div>
+      </article>
+
+      <article class="card">
+        <a class="shot" href="../assets/img/tfm-app-completa.jpg" target="_blank" rel="noopener"><img src="../assets/img/tfm-app.jpg" alt="Screenshot of the Streamlit app: MRI modalities with the tumor segmentation overlaid" width="1200" height="679" loading="lazy"></a>
+        <span class="sector">Master's thesis</span>
+        <h3>Brain tumor segmentation on 3D MRI</h3>
+        <p>Automatic brain tumor segmentation on multimodal 3D MRI with nnU-Net, with an app so non-technical healthcare professionals can review the results. It caps four years working on this problem, from my internship and bachelor's thesis.</p>
+        <p class="result"><strong>Outcome:</strong> Dice 0.90 on the whole tumor across 484 cases, and 5× faster inference at a cost of only 0.24% Dice.</p>
+        <details>
+          <summary>Technical details</summary>
+          <ul>
+          <li>nnU-Net v2 (3D full resolution) pretrained on BraTS 2021 (5-fold ensemble) and evaluated on Medical Decathlon, data it never saw in training; inference on an NVIDIA GPU</li>
+          <li>Comparison against U-Net 3D and SegResNet baselines in MONAI</li>
+          <li>Four modalities (T1, T1CE, T2 and FLAIR) in NIfTI format, read with NiBabel</li>
+          <li>Dice 0.90, 0.79 and 0.75 on whole tumor, tumor core and enhancing tumor; Hausdorff distance below 18 mm</li>
+          <li>Inference optimised with mixed precision (AMP) and no TTA: 14.3 s per patient</li>
+          <li>Streamlit app: slice navigation, modality loading and overlaid masks</li>
+        </ul>
+        </details>
+        <div class="tags"><span>PyTorch</span><span>CUDA</span><span>nnU-Net</span><span>MONAI</span><span>NiBabel</span><span>Streamlit</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="background">
+  <div class="wrap">
+    <h2>Background</h2>
+
+    <div class="timeline">
+      <div>
+        <h3>Experience</h3>
+        <ol class="tl">
+          <li class="step now">
+            <span class="when">Sep 2024 – present</span>
+            <strong>Data Scientist</strong>
+            <span class="where">GantaBI OneClick · Data and AI consultancy · Remote</span>
+            <p>Data science, generative AI and data engineering for clients in healthcare, industry, transport and the social sector. Direct work with hospitals and clients: requirements, estimates and support.</p>
+          </li>
+          <li class="step now">
+            <span class="when">2026 – present</span>
+            <strong>Founder</strong>
+            <span class="where">Biomey Labs · Own project</span>
+            <p>AI platform for psychology practices, live for testing. Designed and built end to end.</p>
+          </li>
+          <li class="step">
+            <span class="when">Nov 2022 – Jun 2023</span>
+            <strong>Data Scientist</strong>
+            <span class="where">GantaBI OneClick · First period</span>
+          </li>
+          <li class="step">
+            <span class="when">Jan 2022 – Jun 2022</span>
+            <strong>Research Intern</strong>
+            <span class="where">University of Alicante · Dept. of Computer Technology</span>
+            <p>Multimodal brain tumor segmentation with a 3D U-Net on BraTS 2020.</p>
+          </li>
+        </ol>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <ol class="tl">
+          <li class="step">
+            <span class="when">2025 – 2026</span>
+            <strong>Master's in Artificial Intelligence</strong>
+            <span class="where">Universidad Internacional de Valencia (VIU)</span>
+          </li>
+          <li class="step">
+            <span class="when">2018 – 2024</span>
+            <strong>Bachelor's in Biomedical Engineering</strong>
+            <span class="where">University of Alicante</span>
+          </li>
+          <li class="step">
+            <span class="when">2021 – 2026</span>
+            <strong>Certifications</strong>
+            <span class="where">NVIDIA Deep Learning Institute · Udemy</span>
+            <ul class="certs">
+              <li>Fundamentals of Deep Learning</li>
+              <li>Fundamentals of Accelerated Computing with Modern CUDA C++</li>
+              <li>Machine Learning A–Z: R and Python for Data Science (in Spanish)</li>
+              <li>Advanced Deep Learning with Python and Keras (in Spanish)</li>
+              <li>NLP: Natural Language Processing with Python</li>
+              <li>Recommender Systems and Deep Learning in Python</li>
+              <li>The Complete Python/PostgreSQL Course 2.0</li>
+              <li>REST APIs with Flask and Python</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+
+    <div class="skills">
+      <div class="skill"><h3>Generative AI and NLP</h3><div class="chips"><span>RAG</span><span>Multi-agent systems</span><span>Hybrid search</span><span>Llama</span><span>Mistral</span><span>Together AI</span><span>Ollama</span><span>Whisper</span><span>Qdrant</span><span>pgvector</span><span>Chroma</span><span>FAISS</span><span>spaCy</span><span>NLTK</span></div></div>
+      <div class="skill"><h3>Machine learning and deep learning</h3><div class="chips"><span>PyTorch</span><span>TensorFlow / Keras</span><span>scikit-learn</span><span>CUDA</span><span>Transfer learning</span><span>Isolation Forest</span><span>Clustering (UMAP, k-modes)</span></div></div>
+      <div class="skill"><h3>Computer vision and medical imaging</h3><div class="chips"><span>OpenCV</span><span>YOLO</span><span>PaddleOCR</span><span>nnU-Net</span><span>MONAI</span><span>NiBabel</span><span>3D MRI</span></div></div>
+      <div class="skill"><h3>Data science and statistics</h3><div class="chips"><span>Python</span><span>R</span><span>pandas</span><span>SciPy</span><span>pingouin</span><span>Longitudinal analysis</span><span>Survey weights</span><span>Multivariate analysis</span></div></div>
+      <div class="skill"><h3>Data engineering and BI</h3><div class="chips"><span>SQL</span><span>PostgreSQL</span><span>SQL Server</span><span>MySQL</span><span>Apache NiFi</span><span>dbt</span><span>Apache Superset</span><span>Power BI</span></div></div>
+      <div class="skill"><h3>Development and cloud</h3><div class="chips"><span>FastAPI</span><span>Flask</span><span>Streamlit</span><span>Next.js</span><span>Supabase</span><span>Redis</span><span>Docker</span><span>Git</span><span>Linux</span><span>AWS (EC2, RDS, Bedrock)</span><span>Twilio</span></div></div>
+      <div class="skill"><h3>Healthcare</h3><div class="chips"><span>ICD and SNOMED</span><span>Medical records</span><span>Medical imaging</span><span>GDPR for health data</span><span>Work with hospitals</span></div></div>
+      <div class="skill"><h3>Ways of working and tools</h3><div class="chips"><span>Agile / Scrum</span><span>User stories</span><span>Effort estimation</span><span>Notion</span><span>Trello</span><span>Monday</span><span>Claude Code</span><span>Codex</span></div></div>
+      <div class="skill"><h3>Languages</h3><div class="chips"><span>Spanish (native)</span><span>Valencian (native)</span><span>English B1 · preparing for C1</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="intro">I'm looking for roles in AI, data science or data engineering. Healthcare is my priority, but I'm open to other sectors. Drop me a line.</p>
+    <div class="contact-box">
+      <div class="email-field">
+        <span class="addr" aria-label="Email">yerayquiles16@gmail.com</span>
+        <button type="button" class="copy" data-copy="yerayquiles16@gmail.com" data-done="Copied!">Copy</button>
+      </div>
+      <div class="contact-actions">
+        <a class="btn" href="mailto:yerayquiles16@gmail.com">Send email</a>
+        <a class="btn" href="../assets/cv/CV_Yeray_Quiles_EN.pdf" download>Download CV</a>
+        <a class="btn" href="https://www.linkedin.com/in/yerayquiles/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>© 2026 Yeray Quiles · <a href="../index.html" hreflang="es">Versión en español</a></footer>
+
+<script>
+document.querySelectorAll(".copy").forEach(b => b.addEventListener("click", async () => {
+  const t = b.textContent;
+  try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = b.dataset.done; }
+  catch { location.href = "mailto:" + b.dataset.copy; return; }
+  setTimeout(() => b.textContent = t, 2000);
+}));
+</script>
+</body>
+</html>
